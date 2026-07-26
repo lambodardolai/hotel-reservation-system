@@ -1,0 +1,5 @@
+customer_id,name,email,phone
+C1,John Doe,john@example.com,1234567890
+C2,Jane Smith,jane@example.com,987654321
+C3,Bob Ross,bob@example.com,555-4321
+C4,Alice Cooper,cooper@example.com,555-9000

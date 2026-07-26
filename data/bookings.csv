@@ -1,0 +1,4 @@
+booking_id,customer_id,room_id,check_in_date,check_out_date,total_price,status
+B1,C1,R101,2026-07-15,2026-07-20,400.0,Confirmed
+B2,C2,R101,2026-07-20,2026-07-25,400.0,Cancelled
+B3,C2,R101,2026-07-20,2026-07-25,400.0,Cancelled

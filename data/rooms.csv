@@ -1,0 +1,6 @@
+room_id,room_type,price_per_night,max_occupancy
+R101,Single,80.0,1
+R102,Single,80.0,1
+R201,Double,120.0,2
+R202,Double,120.0,2
+R301,Suite,250.0,4
